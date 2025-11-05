@@ -1,0 +1,14 @@
+C:\Users\nahom\Desktop\CalculatorApp\bin\Debug\net9.0\CalculatorApp.exe
+C:\Users\nahom\Desktop\CalculatorApp\bin\Debug\net9.0\CalculatorApp.deps.json
+C:\Users\nahom\Desktop\CalculatorApp\bin\Debug\net9.0\CalculatorApp.runtimeconfig.json
+C:\Users\nahom\Desktop\CalculatorApp\bin\Debug\net9.0\CalculatorApp.dll
+C:\Users\nahom\Desktop\CalculatorApp\bin\Debug\net9.0\CalculatorApp.pdb
+C:\Users\nahom\Desktop\CalculatorApp\obj\Debug\net9.0\CalculatorApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nahom\Desktop\CalculatorApp\obj\Debug\net9.0\CalculatorApp.AssemblyInfoInputs.cache
+C:\Users\nahom\Desktop\CalculatorApp\obj\Debug\net9.0\CalculatorApp.AssemblyInfo.cs
+C:\Users\nahom\Desktop\CalculatorApp\obj\Debug\net9.0\CalculatorApp.csproj.CoreCompileInputs.cache
+C:\Users\nahom\Desktop\CalculatorApp\obj\Debug\net9.0\CalculatorApp.dll
+C:\Users\nahom\Desktop\CalculatorApp\obj\Debug\net9.0\refint\CalculatorApp.dll
+C:\Users\nahom\Desktop\CalculatorApp\obj\Debug\net9.0\CalculatorApp.pdb
+C:\Users\nahom\Desktop\CalculatorApp\obj\Debug\net9.0\CalculatorApp.genruntimeconfig.cache
+C:\Users\nahom\Desktop\CalculatorApp\obj\Debug\net9.0\ref\CalculatorApp.dll
